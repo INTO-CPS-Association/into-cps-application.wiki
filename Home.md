@@ -1,4 +1,4 @@
-Welcome to the intocps-ui wiki!
+Welcome to the intocps-application wiki!
 
 Right now, we just dump info here so things are very disorganized.
 
