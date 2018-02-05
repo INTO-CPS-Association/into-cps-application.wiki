@@ -1,1 +1,5 @@
-Welcome to the into-cps-application wiki!
+Welcome to the intocps-ui wiki!
+
+Right now, we just dump info here so things are very disorganized.
+
+If you find something that helps you or others, please add it to the wiki!
