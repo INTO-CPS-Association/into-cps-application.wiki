@@ -19,3 +19,4 @@ Checklist for adding a new feature:
 * Implementing action mappings in `class InitializationController` located in src/init.ts.
 
 # Add external tools to the download manager 
+See [Release Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process)
