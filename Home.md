@@ -1,5 +1,8 @@
-Welcome to the intocps-application wiki!
+Welcome to the INTO-CPS Application wiki.
 
-Right now, we just dump info here so things are very disorganized.
+For information on **adding tools to the INTO-CPS Application** see [New Feature Integration](https://github.com/INTO-CPS-Association/into-cps-application/wiki/New-Feature-Integration)
 
-If you find something that helps you or others, please add it to the wiki!
+For information on **Gulp Tasks** see [Gulp Tasks](https://github.com/INTO-CPS-Association/into-cps-application/wiki/Gulp-Tasks).  
+Gulp is the build system for the INTO-CPS Application
+
+For **Accessing Global Information/Services** e.g. active project and settings see [Common TypeScript Use Cases](https://github.com/INTO-CPS-Association/into-cps-application/wiki/Common-TypeScript-Use-Cases).
