@@ -1,6 +1,6 @@
 Welcome to the INTO-CPS Application wiki.
 
-For information on **adding tools to the INTO-CPS Application** see [New Feature Integration](https://github.com/INTO-CPS-Association/into-cps-application/wiki/New-Feature-Integration)
+For information on **integrating functionality to the INTO-CPS Application** see [New Feature Integration](https://github.com/INTO-CPS-Association/into-cps-application/wiki/New-Feature-Integration)
 
 For information on **Gulp Tasks** see [Gulp Tasks](https://github.com/INTO-CPS-Association/into-cps-application/wiki/Gulp-Tasks).  
 Gulp is the build system for the INTO-CPS Application
