@@ -19,6 +19,3 @@ Checklist for adding a new feature:
 * Add feature category in `class Project` located in src/proj/Project.ts
 * Add action mappings in `class BrowserController` located in src/proj/projbrowserview.ts (typically create, open, rename, and delete)
 * Implementing action mappings in `class InitializationController` located in src/init.ts.
-
-# Add external tools to the download manager 
-See [Release Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process)
