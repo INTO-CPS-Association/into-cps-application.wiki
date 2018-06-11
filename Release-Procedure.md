@@ -1,16 +1,8 @@
-We agree on four releases yearly and these are created as milestones. If a planned feature is not ready, we don't delay the release -- the feature is pushed for the next release.
+# Release Schedule
+Releases of the INTO-CPS Application follows releases of the tools, see this [wiki](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki)
 
-Milestones track each release and document the main features we plan to release. 
-Release Process
----
-
-The release process has a few steps...
-
-Around **1-1.5 weeks** before a release, an email is sent to inform key people about any new features/changes that are coming in the release. The key people are: TODO
-
-Around **2-3 days** before a release, the testing procedures are executed.
-
-The mechanics of a release itself are pretty simple. Basically, it boils down to the following:
+# Release how-to
+The mechanics of a release are the following:
 
 1. run `gulp prep-release`
  * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds); bump the version again and change the suffix back to dev; push again
