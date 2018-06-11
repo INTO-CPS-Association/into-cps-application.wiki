@@ -1,6 +1,8 @@
 # Common Services
 Some services are available everywhere in the app such as settings and the simulation service. These can be accessed by every view. See [Common TypeScript use cases](https://github.com/INTO-CPS-Association/into-cps-application/wiki/Common-TypeScript-use-cases)
 
+For details on **adding external tools to the download manager**, see [Release Process](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process)
+
 # Integrating a new feature with view
 The activation of a feature in the application is based on action mappings. For example, double clicking a file with the extension .mm.json opens the multi-model view. Implementation wise, the [following is executed](https://github.com/INTO-CPS-Association/into-cps-application/blob/development/src/init.ts#L251-L253): 
 ```javascript
