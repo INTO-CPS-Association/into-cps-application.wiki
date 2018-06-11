@@ -1,15 +1,14 @@
-We have a fixed release schedule. We release roughly once a month. There is a release plan for features but we can be flexible. If a planned feature is not ready, we don't delay the release -- the feature is pushed for the next release.
+We agree on four releases yearly and these are created as milestones. If a planned feature is not ready, we don't delay the release -- the feature is pushed for the next release.
 
-Milestones track each release and document the main features we plan to release. The milestones are named after the project months (M18, M25, etc.). Each release is done a few days after the end of the project month. So, for example M25 (January) is released on February 6.
-
+Milestones track each release and document the main features we plan to release. 
 Release Process
 ---
 
 The release process has a few steps...
 
-Around **1-1.5 weeks** before a release, an email is sent to inform key people about any new features/changes that are coming in the release. The key people are: WP1, WP4, WP5, Tool Tsar, Workflows Owner, Examples Owner.
+Around **1-1.5 weeks** before a release, an email is sent to inform key people about any new features/changes that are coming in the release. The key people are: TODO
 
-Around **2-3 days** before a release, a release candidate should be sent to the tool tsar (and a few other key people that expressed interest) for testing any new features.
+Around **2-3 days** before a release, the testing procedures are executed.
 
 The mechanics of a release itself are pretty simple. Basically, it boils down to the following:
 
