@@ -1,5 +1,5 @@
-Node Package Manager (NPM) is a package management system used to maintain packages used by the application.  
-Gulp is a build system used to build the application.
+* **Node Package Manager (NPM)** is a package management system used to maintain packages used by the application.  
+* **Gulp** is a build system used to build the application.
 
 How to build
 ---
