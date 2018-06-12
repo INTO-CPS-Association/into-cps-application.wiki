@@ -1,13 +1,3 @@
-
-The INTO-CPS Application is the frontend of the INTO-CPS Tool Chain. It is used
-to configure and run FMI-based co-simulations. Other features include model
-checking, test automation and design space exploration.
-
-The App is primarily a UI. Most of the modelling and simulation work is done by
-the INTO-CPS tools themselves. These can be downloaded from within the app.  
-
-![The INTO-CPS Application](https://github.com/INTO-CPS-Association/into-cps-application/blob/development/src/resources/screenshot.png?raw=true "The INTO-CPS App")
-
 For information on **integrating functionality to the INTO-CPS Application** see [New Feature Integration](https://github.com/INTO-CPS-Association/into-cps-application/wiki/New-Feature-Integration)
 
 For information on **NPM and Gulp** and **How to Build the Application** see [NPM Gulp Tasks](https://github.com/INTO-CPS-Association/into-cps-application/wiki/NPM-Gulp-Tasks). 
