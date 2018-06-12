@@ -5,30 +5,14 @@ checking, test automation and design space exploration.
 
 The App is primarily a UI. Most of the modelling and simulation work is done by
 the INTO-CPS tools themselves. These can be downloaded from within the app.  
-For additional details besides this document, see the [wiki](https://github.com/INTO-CPS-Association/into-cps-application/wiki). 
 
-![The INTO-CPS Application](src/resources/screenshot.png?raw=true "The INTO-CPS App")
+![The INTO-CPS Application](https://github.com/INTO-CPS-Association/into-cps-application/blob/development/src/resources/screenshot.png?raw=true "The INTO-CPS App")
 
 For information on **integrating functionality to the INTO-CPS Application** see [New Feature Integration](https://github.com/INTO-CPS-Association/into-cps-application/wiki/New-Feature-Integration)
 
-For information on **NPM and Gulp** see [NPM Gulp Tasks](hhttps://github.com/INTO-CPS-Association/into-cps-application/wiki/NPM-Gulp-Tasks).  
-Gulp is the build system for the INTO-CPS Application
+For information on **NPM and Gulp** and **How to Build the Application** see [NPM Gulp Tasks](https://github.com/INTO-CPS-Association/into-cps-application/wiki/NPM-Gulp-Tasks). 
 
 For **Accessing Global Information/Services** e.g. active project and settings see [Common TypeScript Use Cases](https://github.com/INTO-CPS-Association/into-cps-application/wiki/Common-TypeScript-Use-Cases).
-
-How to build
----
-The app is built with [Electron](http://electron.atom.io/) and
-[Node.js](https://nodejs.org/) (v6 recommended). You need npm (comes with Node.js). Npm 3 or higher is required. Npm
-can be upgraded with `npm install npm@latest -g`. We use Gulp to manage tasks. It's easiest to have it installed globally (`npm install -g gulp`). 
-
-After checking out the repo:
-
-1. To install node dependencies: `npm install`
-2. To install other resources: `gulp init`
-3. To build the UI: `gulp`
-4. To run it: `npm start`
-
 
 Development
 ---
