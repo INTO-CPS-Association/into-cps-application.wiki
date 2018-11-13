@@ -22,18 +22,18 @@ There are a few known issues with the app:
 
 * When creating/importing projects, no check is made for the root path. The project will not open/import correctly if given an invalid path.
 * When importing examples or projects through Git, if you import an already imported project to the same location, the download manager will sometimes hang at 0% progress. 
-* The app has no explicit setting for proxies. In order to use it behind a proxy, please set the `HTTP_PROXY` environment variable (see https://github.com/into-cps/intocps-ui/wiki/Working-with-a-proxy)
+* The app has no explicit setting for proxies. In order to use it behind a proxy, please set the `HTTP_PROXY` environment variable (see https://github.com/INTO-CPS-Association/into-cps-application/wiki/Working-with-a-proxy)
 
-For the full list, see https://github.com/into-cps/intocps-ui/issues.
+For the full list, see https://github.com/INTO-CPS-Association/into-cps-application/issues.
 
 
 ### Problems and Troubleshooting
 
-If you run into any problems, please use the issue tracker at <https://github.com/into-cps/intocps-ui/issues>. The tracker is also available from within the app itself via `Help > Report Issue`
+If you run into any problems, please use the issue tracker at <https://github.com/INTO-CPS-Association/into-cps-application/issues>. The tracker is also available from within the app itself via `Help > Report Issue`
 
 ### Other Resources
-* [INTO-CPS Application User Manual](https://github.com/into-cps/into-cps.github.io/raw/master/manuals/INTO-CPS_User_Manual.pdf)
-* [INTO-CPS Project site](http://into-cps.au.dk/)
-* [INTO-CPS Release site](http://into-cps.github.io/)
-* [App Developers Wiki](https://github.com/into-cps/intocps-ui/wiki)
+* [INTO-CPS Application User Manual](https://github.com/INTO-CPS-Association/Documentation/blob/master/user_manual/INTO-CPS_toolchain_User_Manual.pdf)
+* [INTO-CPS Project site](http://into-cps.org/)
+* [INTO-CPS Release site](http://into-cps-association.github.io/)
+* [App Developers Wiki](https://github.com/INTO-CPS-Association/into-cps-application/wiki)
 ```
