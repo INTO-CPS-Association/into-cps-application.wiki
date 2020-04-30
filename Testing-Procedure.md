@@ -12,15 +12,19 @@ The app use cases are described in a set of tutorials
 ### Tutorial 0
 
 * Remove install folder 
-  *(@mdinc1972 please fill in where it is typically in windows)
+
+  * (@mdinc1972 please fill in where it is typically in windows)
   * Linux
   * Mac
 * Remove install_downloads 
-  *(Please fill in where it is typically in windows)
+
+  * (Please fill in where it is typically in windows)
   * Linux
   * Mac
-* Remove Settings folder (Please fill in where it is typically in windows)
-  *(Please fill in where it is typically in windows)
+
+* Remove Settings folder
+
+  * (Please fill in where it is typically in windows)
   * Linux
   * Mac
 
