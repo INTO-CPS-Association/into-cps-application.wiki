@@ -9,7 +9,11 @@ The mechanics of a release are the following:
 
 2. [Optional] Remove stale or inactive branches from origin.
 
-3. Merge the development branch into the master branch, check if [Github action](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeeded. 
+3. Merge and Push the development branch into the master branch, check if [Github action](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeeded. 
+```console
+    git merge development 
+    git push
+```
 
 4. run `gulp prep-release` from the `master` branch
    * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds); bump the version again and change the suffix back to dev; push again
