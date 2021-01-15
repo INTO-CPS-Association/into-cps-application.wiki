@@ -15,20 +15,39 @@ The mechanics of a release are the following:
     git push
 ```
 
-4. Test the artifact from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) by downloading each artifact and run/test them in your local machine.
+4. Test the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) by downloading each artifact and run/test them in your local machine.
 
-4. run `gulp prep-release` from the `master` branch
-   * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds); bump the version again and change the suffix back to dev; push again
+5. run `gulp prep-release` from the `master` branch
+   * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds).
    * By default, an RC is created.  Use `--rel` option to create a release instead. 
    * By default, a patch bump is made. Use `--vt minor|major` to create minor or major version bumps.
-5. Once Jenkis builds, download the packages (http://overture.au.dk/into-cps/into-cps-app/master/) and upload to the release page on GitHub. Be sure to type some release notes (see below)
-6. For full releases (non RC), clean up issues and milestones (see step 1).
+   * Examples:
+       * The next command bumps v4.0.1-rc into v4.0.1
+        ```console
+            gulp prep-release --rel
+        ```
 
+       * The next command bumps v4.0.1 into v4.1.0
+        ```console
+            gulp prep-release --rel --vt minor
+        ```
 
+       * The next command bumps v4.0.1 into v5.0.0
+        ```console
+            gulp prep-release --rel --vt major
+        ```
 
-Making a release page
----
-The [GitHub release page](https://github.com/into-cps/intocps-ui/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
+6. bump the version again and change the suffix back to dev; push again.
+```console
+    gulp prep-new-dev
+```
+
+7. Merge the master branch into the development branch.
+
+8. Download the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions), prepare zips, and upload to the release page on GitHub. Be sure to type some release notes (see below).
+   * The [GitHub release page](https://github.com/into-cps/intocps-ui/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
+
+9. You are done, notify the stakeholders.
 
 Version Numbering
 ---
