@@ -15,6 +15,8 @@ The mechanics of a release are the following:
     git push
 ```
 
+4. Test the artifact from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) by downloading each artifact and run/test them in your local machine.
+
 4. run `gulp prep-release` from the `master` branch
    * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds); bump the version again and change the suffix back to dev; push again
    * By default, an RC is created.  Use `--rel` option to create a release instead. 
