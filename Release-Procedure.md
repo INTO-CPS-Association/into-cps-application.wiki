@@ -4,16 +4,16 @@ Releases of the INTO-CPS Application follows releases of the tools, see this [wi
 # Release how-to
 The mechanics of a release are the following:
 
-1. run `gulp prep-release` from the `master` branch
+1. As part of a full release, move any open issues to the next milestone (create the next milestone, if it does not yet exist). Then close the milestone associated with the release.
+
+2. run `gulp prep-release` from the `master` branch
  * this will: bump the version number and change the release suffix; push to GitHub (so Jenkins builds); bump the version again and change the suffix back to dev; push again
  * By default, an RC is created.  Use `--rel` option to create a release instead. 
  * By default, a patch bump is made. Use `--vt minor|major` to create minor or major version bumps.
-2. Once Jenkis builds, download the packages (http://overture.au.dk/into-cps/into-cps-app/master/) and upload to the release page on GitHub. Be sure to type some release notes (see below)
-3. For full releases (non RC), clean up issues and milestones (see below).
+3. Once Jenkis builds, download the packages (http://overture.au.dk/into-cps/into-cps-app/master/) and upload to the release page on GitHub. Be sure to type some release notes (see below)
+4. For full releases (non RC), clean up issues and milestones (see below).
 
-Issues and Milestones
----
-As part of a full release, move any open issues to the next milestone (create the next milestone, if it does not yet exist). Then close the milestone associated with the release.
+
 
 Making a release page
 ---
