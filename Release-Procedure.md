@@ -3,7 +3,7 @@
 # Release how-to
 The mechanics of a release are the following:
 
-0. [Optional] Check if there are download manager tools in development that need to move to release in  [wiki](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki)
+0. [Optional] Align with [github.io page](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io). Check if there are download manager tools updates in the [development branch](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/commits/development) that can be moved into the [release branch](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/commits/master). The point here is that you can test the new tools while testing as part of this release.
 
 1. As part of a full release, move any open issues to the next milestone (create the next milestone, if it does not yet exist). Then close the milestone associated with the release.
 
