@@ -44,7 +44,7 @@ The mechanics of a release are the following:
 
 7. Merge the master branch into the development branch.
 
-8. Download the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions), prepare zips, and upload to the release page on GitHub. Be sure to type some release notes (see below).
+8. Download the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions), prepare zips, and upload to the release page on the [GitHub release page](https://github.com/into-cps/intocps-ui/releases). Be sure to type some release notes (see below).
    * The [GitHub release page](https://github.com/into-cps/intocps-ui/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
 
 9. You are done, notify the stakeholders.
