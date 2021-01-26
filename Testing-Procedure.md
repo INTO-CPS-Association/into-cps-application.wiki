@@ -13,7 +13,7 @@ The app use cases are described in a set of tutorials
 
 * Remove install folder 
 
-  * (@mdinc1972 please fill in where it is typically in windows)
+  * (please fill in where it is typically in windows)
   * Linux
   * Mac
 * Remove install_downloads 
