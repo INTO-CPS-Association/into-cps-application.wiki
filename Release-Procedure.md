@@ -11,7 +11,10 @@ The mechanics of a release are the following:
 
 3. Merge and Push the development branch into the master branch, check if [Github action](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeeded. 
 ```console
+    git checkout development
+    git pull
     git checkout master
+    git pull
     git merge development 
     git push
 ```
