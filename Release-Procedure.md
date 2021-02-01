@@ -9,6 +9,8 @@ The mechanics of a release are the following:
 
 2. [Optional] Remove stale or inactive branches from origin.
 
+3. Draft a new Release 
+
 3. Merge and Push the development branch into the master branch, check if [Github action](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeeded. 
 ```console
     git checkout development
