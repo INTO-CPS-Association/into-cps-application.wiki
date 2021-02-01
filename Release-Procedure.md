@@ -73,7 +73,7 @@ The mechanics of a release are the following:
 11. You are done, notify the stakeholders.
 
 Version Numbering
----https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh
+---
 We use semantic versioning: `X.Y.Z`
 * `X`: Major versions. Compatibility-breaking changes
 * `Y`: Minor versions. New functionality; maintains compatibility
