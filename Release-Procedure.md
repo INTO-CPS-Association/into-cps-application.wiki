@@ -1,6 +1,6 @@
 
 
-# Release how-to
+# Release How-To
 The mechanics of a release are the following:
 
 0. [Optional] Check if there are download manager tools updates in the [development branch](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/commits/development) that can be moved into the [release branch](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/commits/master). The point here is that you can test the new tools while testing as part of this release. Follow the steps in [Activating the release](https://github.com/INTO-CPS-Association/INTO-CPS-Association.github.io/wiki/Release-Process#2-activating-the-release-au)
@@ -46,7 +46,7 @@ The mechanics of a release are the following:
             gulp prep-release --rel --vt major
         ```
 
-6. Verify that the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeded again.
+6. Verify that the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeed again.
 
 7. [Skip in case of release candidate!] Bump the patch version again and change the suffix back to dev; push again. 
     * The next command bumps v4.0.1 into v4.0.2-dev
@@ -59,7 +59,17 @@ The mechanics of a release are the following:
 9. Download the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions), prepare zips, and upload to the release page on the [GitHub release page](https://github.com/INTO-CPS-Association/into-cps-application/releases). Be sure to type some release notes (see below).
    * The [GitHub release page](https://github.com/INTO-CPS-Association/into-cps-application/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
 
-10. You are done, notify the stakeholders.
+10. Sign the Mac OS version:
+   1. Get [electron-sign.sh](https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh) into
+   2. Get certificates-master from private gitlab
+   3. Run 
+     ```./electron-sign.sh app.zip
+     ```
+   4. Upload the now signed app.zip file into the release folder 
+
+
+
+11. You are done, notify the stakeholders.
 
 Version Numbering
 ---
