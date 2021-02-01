@@ -46,7 +46,7 @@ The mechanics of a release are the following:
             gulp prep-release --rel --vt major
         ```
 
-6. Test the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) by downloading each artifact and run/test them in your local machine.
+6. Verify that the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeded again.
 
 7. [Skip in case of release candidate!] Bump the patch version again and change the suffix back to dev; push again. 
     * The next command bumps v4.0.1 into v4.0.2-dev
