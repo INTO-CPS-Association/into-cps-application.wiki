@@ -46,7 +46,7 @@ The mechanics of a release are the following:
             gulp prep-release --rel --vt major
         ```
 
-6. bump the version again and change the suffix back to dev; push again.
+6. [Skip in case of release candidate!] Bump the version again and change the suffix back to dev; push again. 
 ```console
     gulp prep-new-dev
 ```
