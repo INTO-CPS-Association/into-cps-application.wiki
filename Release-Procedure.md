@@ -60,19 +60,20 @@ The mechanics of a release are the following:
    * The [GitHub release page](https://github.com/INTO-CPS-Association/into-cps-application/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
 
 10. Sign the Mac OS version:
-   1. Get [electron-sign.sh](https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh) into
-   2. Get certificates-master from private gitlab
-   3. Run 
-     ```./electron-sign.sh app.zip
+    1. Get [electron-sign.sh](https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh) into
+    2. Get certificates-master from private gitlab
+    3. Run 
      ```
-   4. Upload the now signed app.zip file into the release folder 
+        ./electron-sign.sh app.zip
+     ```
+    4. Upload the now signed app.zip file into the release folder 
 
 
 
 11. You are done, notify the stakeholders.
 
 Version Numbering
----
+---https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh
 We use semantic versioning: `X.Y.Z`
 * `X`: Major versions. Compatibility-breaking changes
 * `Y`: Minor versions. New functionality; maintains compatibility
