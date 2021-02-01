@@ -22,6 +22,11 @@ The mechanics of a release are the following:
    * By default, an RC is created.  Use `--rel` option to create a release instead. 
    * By default, a patch bump is made. Use `--vt minor|major` to create minor or major version bumps.
    * Examples:
+       * The next command bumps v4.0.1 into v4.0.2-rc
+        ```console
+            gulp prep-release 
+        ```
+
        * The next command bumps v4.0.1-rc into v4.0.1
         ```console
             gulp prep-release --rel
