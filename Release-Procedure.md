@@ -47,7 +47,7 @@ The mechanics of a release are the following:
         ```
 
 6. [Skip in case of release candidate!] Bump the patch version again and change the suffix back to dev; push again. 
-    * The next command bumps v4.0.1 -> v4.0.2-dev
+    * The next command bumps v4.0.1 into v4.0.2-dev
 ```console
     gulp prep-new-dev
 ```
