@@ -7,7 +7,7 @@ The mechanics of a release are the following:
 
 1. As part of a full release, move any open issues to the next milestone (create the next milestone, if it does not yet exist). Then close the milestone associated with the release.
 
-2. [Optional] Remove stale or inactive branches from origin.
+2. Remove stale or inactive branches from origin.
 
 3. Merge and Push the development branch into the master branch, check if [Github action](https://github.com/INTO-CPS-Association/into-cps-application/actions) succeeded. 
 ```console
@@ -59,7 +59,7 @@ The mechanics of a release are the following:
 9. Download the artifacts from the [Github actions](https://github.com/INTO-CPS-Association/into-cps-application/actions), prepare zips, and upload to the release page on the [GitHub release page](https://github.com/INTO-CPS-Association/into-cps-application/releases). Be sure to type some release notes (see below).
    * The [GitHub release page](https://github.com/INTO-CPS-Association/into-cps-application/releases) is used to host releases. Creating the release page involves typing the release notes and uploading the binaries. For consistency, please use the [[Release Page Template]] for any new release notes. Release notes should draw attention to new features and provide minimal detail about how they are used.
 
-10. Sign the Mac OS version:
+10. [Skip in case of release candidate!] Sign the Mac OS version:
     1. Get [electron-sign.sh](https://github.com/overturetool/overture-release-scripts/blob/master/electron-app-sign.sh) (!! Last time sign-overture.sh ran OK... Remove me after try with the electron-app-sign.sh)
     2. Get certificates-master from private gitlab
     3. Run 
